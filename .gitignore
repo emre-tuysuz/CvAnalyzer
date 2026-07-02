@@ -1,0 +1,47 @@
+# ── .NET ──
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ── NuGet ──
+*.nupkg
+**/packages/
+
+# ── IDE ──
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Gizli / Hassas Dosyalar ──
+# User Secrets (.NET) — zaten kullanıcı dizinindedir ama emin olmak için
+secrets.json
+
+# Environment dosyaları
+.env
+.env.local
+.env.production
+
+# appsettings içindeki gizli override
+appsettings.Secrets.json
+
+# ── Build çıktıları ──
+publish/
+out/
+
+# ── OS ──
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── Loglar ──
+*.log
+logs/
+
+# ── Diğer ──
+build_output.txt
